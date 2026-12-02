@@ -1,8 +1,8 @@
 # Written by scripts/release.sh in the Pantallama source repository. Do not edit
 # by hand: the next release overwrites this file.
 cask "pantallama" do
-  version "0.30.0"
-  sha256 "0e386a665e8269c9d5271e0f503ab91a6d3adfbd38e57796fa48ad4b26b1b753"
+  version "0.31.0"
+  sha256 "9da7b3dfe864f12c36a0046c78d6789fea5bede94b21d5249e80a332a884735e"
 
   url "https://github.com/yurishevtsov/homebrew-pantallama/releases/download/v#{version}/Pantallama-#{version}.zip"
   name "Pantallama"
